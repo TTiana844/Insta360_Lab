@@ -454,9 +454,10 @@ const BOOK='./Insta360_Ucebnica.pdf';
 const BOOK_PAGES={glossary:1,schemes:2,windows:3,grading:25};
 const EX=[
   {id:1,
-   title:"Prvé zoznámenie s kamerou a príprava na nahrávanie",
-   short:"Príprava kamery",
-   goal:"Priprav kameru na prvé samostatné nahrávanie — od vybalenia až po testovací záber.",
+   intro:true,
+   title:"Úvod: príprava kamery (väčšinu stačí urobiť raz)",
+   short:"Úvod: príprava",
+   goal:"Čo treba urobiť raz, keď kameru používaš prvýkrát alebo vložíš novú kartu, a čo len rýchlo skontroluješ pred každým nahrávaním. Úvod sa neodovzdáva a nehodnotí.",
    team:true,
    defMode:"solo",
    roles:["Technik kamery", "Operátor aplikácie", "Kameraman"],
@@ -468,8 +469,7 @@ const EX=[
    criteria:CRIT,
    checklist:["Kamera nabitá na min. 80 %", "microSD karta naformátovaná priamo v kamere (Settings → SD Card → Format)", "Aplikácia Insta360 spárovaná s kamerou", "Firmvér skontrolovaný, prípadne aktualizovaný", "Nahratý testovací záber v dĺžke aspoň 10 s (5.7K @ 30 fps)"],
    kw:["Insta360 X3", "microSD V30", "Bluetooth", "firmvér", "5.7K", "neviditeľná tyč"],
-   ref:"Batéria aspoň 80 % (nabíjanie cez USB-C). microSD štandardu UHS-I V30/U3, formátovanie v kamere cez Settings → SD Card → Format. Párovanie cez Bluetooth s aplikáciou Insta360 (potvrdenie na displeji kamery). Kontrola a aktualizácia firmvéru v aplikácii. Testovací záznam: 5.7K @ 30 fps, aspoň 10 s, kamera na neviditeľnej tyči.",
-   tut:{theory:"Insta360 je 360° kamera s dvoma protiľahlými objektívmi typu „rybie oko“. Ich zábery softvér neskôr spojí do jedného sférického obrazu. Pred prvým nahrávaním treba kameru pripraviť: nabiť batériu, vložiť a naformátovať microSD kartu (UHS-I V30/U3), spárovať kameru s aplikáciou Insta360 a skontrolovať firmvér. Až potom nasleduje testovací záber na neviditeľnej tyči.",imgs:[{"src": "./img/cv01-1.jpg", "cap": "Schéma A — fyzické a bezdrôtové prepojenie kamery (USB-C, Bluetooth, Wi-Fi, SD karta)."}, {"src": "./img/cv01-2.jpg", "cap": "Nabíjanie kamery cez USB-C — cieľom je aspoň 80 %."}, {"src": "./img/cv01-3.jpg", "cap": "Vloženie microSD karty a formátovanie priamo v kamere."}, {"src": "./img/cv01-4.jpg", "cap": "Párovanie kamery s aplikáciou Insta360 cez Bluetooth."}, {"src": "./img/cv01-5.jpg", "cap": "Kontrola a aktualizácia firmvéru v aplikácii."}, {"src": "./img/cv01-6.jpg", "cap": "Testovací záznam na neviditeľnej tyči — minimálne 10 s."}],steps:["Nabi kameru cez USB-C kábel aspoň na 80 %.", "Vlož microSD kartu (UHS-I V30/U3), zapni kameru a v Settings → SD Card zvoľ Format.", "Zapni Bluetooth v telefóne, otvor aplikáciu Insta360, vyhľadaj kameru a potvrď párovanie na displeji kamery.", "V aplikácii skontroluj verziu firmvéru a ak je dostupná aktualizácia, spusti ju.", "Namontuj neviditeľnú tyč, zapni záznam v rozlíšení 5.7K @ 30 fps a nahraj testovací záber aspoň 10 s."],page:4,chapter:1}},
+   tut:{theory:"Insta360 je 360° kamera s dvoma protiľahlými objektívmi typu „rybie oko“. Ich zábery softvér neskôr spojí do jedného sférického obrazu. Príprava kamery má dve časti. <b>Raz</b> (pri prvom použití alebo pri novej karte) kartu naformátuješ a kameru spáruješ s aplikáciou. <b>Pred každým nahrávaním</b> už len rýchlo skontroluješ batériu a nastavenie. Kartu pritom <b>neformátuješ</b>, lebo formátovanie zmaže všetky nahrávky na nej.",imgs:[{"src": "./img/cv01-1.jpg", "cap": "Schéma A — fyzické a bezdrôtové prepojenie kamery (USB-C, Bluetooth, Wi-Fi, SD karta)."}, {"src": "./img/cv01-2.jpg", "cap": "Nabíjanie cez USB-C — nabíjaj len vtedy, keď je batéria pod 80 %."}, {"src": "./img/cv01-3.jpg", "cap": "Vloženie microSD karty a formátovanie priamo v kamere — robí sa len raz pri novej karte."}, {"src": "./img/cv01-4.jpg", "cap": "Párovanie kamery s aplikáciou Insta360 cez Bluetooth — stačí raz."}, {"src": "./img/cv01-5.jpg", "cap": "Kontrola a aktualizácia firmvéru v aplikácii."}, {"src": "./img/cv01-6.jpg", "cap": "Testovací záznam na neviditeľnej tyči — minimálne 10 s."}],groups:[{h:"Raz (pri prvom použití kamery alebo pri novej karte)",steps:["Vlož microSD kartu (UHS-I V30/U3), zapni kameru a v Settings → SD Card zvoľ Format.","Zapni Bluetooth v telefóne, otvor aplikáciu Insta360, vyhľadaj kameru a potvrď párovanie na displeji kamery.","V aplikácii skontroluj verziu firmvéru a ak je dostupná aktualizácia, spusti ju."]},{h:"Pred každým nahrávaním (rýchla kontrola)",steps:["Skontroluj batériu. Ak je pod 80 %, nabi ju cez USB-C, inak ju nenabíjaj.","Kartu neformátuj. Ak je plná, najprv si prenes nahrávky.","Skontroluj nastavenie 5.7K @ 30 fps a namontuj kameru na neviditeľnú tyč.","Nahraj krátky testovací záber (aspoň 10 s) a over, že sa ukladá."]}],steps:[],page:4,chapter:1}},
   {id:2,
    title:"Princípy nakrúcania a kompozícia v 360° priestore",
    short:"Nakrúcanie a kompozícia",
@@ -485,7 +485,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Tyč namontovaná presne v osi kamery (1/4\" závit)", "Dodržaný odstup od blízkych objektov (viac ako 50 cm)", "Vyváženie bielej nastavené manuálne (WB 5600K)", "Nahraný dynamický 360° záber bez prstov v šošovkách"],
    kw:["neviditeľná tyč", "línia švu", "50 cm", "vyváženie bielej", "5600K", "slepý uhol"],
-   ref:"Tyč sa skrutkuje do 1/4\" závitu na spodku kamery a musí byť v osi tela kamery (vychádza zo slepého uhla medzi objektívmi). Odstup od objektov aspoň 50 cm kvôli línii švu. Svetlo zboku, Auto Exposure s uzamknutým vyvážením bielej (WB 5600K). Dynamický záber: prechod okolo objektu s tyčou nad hlavou (Drone-like shot), bez prstov v šošovkách.",
    tut:{theory:"Pri 360° nakrúcaní sa zaznamenáva všetko okolo kamery. Neviditeľná tyč (Invisible Selfie Stick) musí vychádzať presne zo slepého uhla medzi objektívmi — softvér ju potom zo záberu vymaže. Objekty drž aspoň 50 cm od kamery, inak sa pri línii švu (Stitching Line) deformujú. Hlavné svetlo má dopadať zboku, aby boli obe šošovky osvetlené rovnako.",imgs:[{"src": "./img/cv02-1.jpg", "cap": "Celkový záber: tyč pod uhlom 45° a slnko zboku, ktoré rovnomerne osvetľuje obe šošovky."}, {"src": "./img/cv02-2.jpg", "cap": "Detail kamery na tyči — obe šošovky sú osvetlené rovnako, bez prepalov."}, {"src": "./img/cv02-3.jpg", "cap": "Pohľad zhora: tyč vychádza zo slepého uhla medzi objektívmi, preto je v obraze neviditeľná."}],steps:["Naskrutkuj neviditeľnú tyč do 1/4\" závitu na spodku kamery, presne v osi tela kamery.", "Drž kameru aspoň 50 cm od všetkých blízkych objektov, aby sa nedeformovala línia švu.", "Natoč kameru tak, aby hlavné svetlo dopadalo zboku. Zapni Auto Exposure a uzamkni vyváženie bielej (WB 5600K).", "Nahraj dynamický záber — obchádzaj objekt s tyčou nad hlavou (Drone-like shot) a nezasahuj prstami do šošoviek."],page:8,chapter:2}},
   {id:3,
    title:"Import, Stitching a stabilizácia v Insta360 Studio",
@@ -502,7 +501,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Dvojica súborov .INSV načítaná v Insta360 Studio", "FlowState Stabilization a Horizon Lock sú aktívne", "Spoj dvoch objektívov je zarovnaný bez duchov (Optical Stitching)", "Neviditeľná tyč je zo záberu odstránená (Invisible Selfie Stick Optimization)"],
    kw:[".INSV", "Optical Stitching", "FlowState", "Horizon Lock", "Media Properties", "Invisible Selfie Stick"],
-   ref:"Import dvojice súborov .INSV (…_00_… a …_10_…) do panela médií v Insta360 Studio. V paneli Media Properties zapnúť FlowState Stabilization a Direction Lock / Horizon Lock. V záložke Stitching zvoliť Optical Stitching; pri viditeľnom skoku použiť Chromatic Calibration alebo Stitching Auto-Calibration. Invisible Selfie Stick Optimization odstráni tyč zo záberu.",
    tut:{theory:"Surové súbory .INSV obsahujú nespracované streamy z oboch objektívov aj dáta z gyroskopu. V Insta360 Studio sa z nich zošitím (stitching) vytvorí súvislý ekvirektangulárny obraz. FlowState vyhladí otrasy podľa 6-osového gyroskopu a Horizon Lock udrží horizont vodorovný. Ak je na spoji vidieť skok, použi Optical Stitching a kalibráciu.",imgs:[{"src": "./img/cv03-1.jpg", "cap": "Rozloženie okna Insta360 Studio: panel médií, náhľad 360° scény, časová os a panel vlastností."}, {"src": "./img/cv03-2.jpg", "cap": "Import dvojice súborov .INSV do Insta360 Studio."}, {"src": "./img/cv03-3.jpg", "cap": "Nastavenia v paneli vpravo: stabilizácia a stitching."}],steps:["Otvor Insta360 Studio a pretiahni dvojicu súborov .INSV do panela médií.", "V paneli Media Properties začiarkni FlowState Stabilization a Direction Lock / Horizon Lock.", "V záložke Stitching zvoľ Optical Stitching. Ak je na spoji vidieť skok, klikni na Chromatic Calibration alebo Stitching Auto-Calibration.", "V ponuke Stitching over možnosť Invisible Selfie Stick Optimization."],page:11,chapter:3}},
   {id:4,
    title:"Reframe a animácia pohľadov v Insta360 Studio",
@@ -519,7 +517,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Vytvorený úvodný pohľad Tiny Planet (keyframe na 00:00)", "Plynulý prechod na širokouhlý pohľad (keyframe na 00:05, FOV Linear)", "Aplikované AI sledovanie Deep Track", "Interpolácia pohybu kamery nastavená na Ease In/Out"],
    kw:["Reframe", "Keyframe", "Tiny Planet", "FOV", "Deep Track", "Ease In/Out"],
-   ref:"Prvý keyframe na 00:00 s pohľadom Tiny Planet (tlačidlo + Keyframe). Druhý keyframe na 00:05 s detailom aktéra a FOV Linear. Deep Track 2.0 (pravý klik na objekt v náhľade) sleduje aktéra automaticky. Interpolácia medzi keyframes: Ease In/Out.",
    tut:{theory:"Reframing vytvorí zo sférického 360° videa klasické 2D video (16:9, 9:16 alebo 1:1) výberom virtuálneho uhla kamery. Medzi dvoma keyframes (Yaw, Pitch, Roll, FOV) softvér pohyb dopočíta plynule. Deep Track vie automaticky sledovať vybraný objekt a udržať ho v strede záberu.",imgs:[{"src": "./img/cv04-1.jpg", "cap": "Tri pohľady na časovej osi: Tiny Planet, Wide Angle a Deep Track s plynulou transformáciou."}, {"src": "./img/cv04-2.jpg", "cap": "Očakávaný pohyb virtuálnej kamery medzi kľúčovými snímkami."}],steps:["Na časovej osi choď na 00:00, v náhľade zvoľ pohľad Tiny Planet, uprav uhol a klikni na + Keyframe.", "Posuň sa na 00:05, otoč pohľad na detail aktéra, zmeň FOV na Linear a pridaj druhý keyframe.", "Klikni pravým tlačidlom na aktéra v náhľade a zvoľ Deep Track 2.0 — softvér prepočíta kľúčové body sám.", "Interpoláciu medzi keyframes nastav na Ease In/Out pre plynulý nábeh pohybu."],page:13,chapter:4}},
   {id:5,
    title:"Export a voľba kodekov z Insta360 Studio",
@@ -536,7 +533,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Zvolený typ exportu Reframed Video a správny pomer strán (16:9 alebo 9:16)", "Rozlíšenie nastavené na 4K UHD (3840 × 2160), pri 9:16 na 1080 × 1920", "Kodek ProRes 422 alebo H.265 s vysokým bitrate (Super High, min. 80–100 Mbps)", "Export úspešne dokončený a súbor uložený v pracovnom priečinku"],
    kw:["Reframed Video", "ProRes 422", "H.265", "bitrate", "3840 × 2160", "fps"],
-   ref:"Export: žlté tlačidlo Export → typ Reframed Video. Rozlíšenie 3840 × 2160 (16:9) alebo 1080 × 1920 (9:16). Frame Rate podľa zdroja (napr. 30/60 fps). Encoding ProRes 422 (priama práca v Premiere Pro) alebo H.265 pri nedostatku miesta. Bitrate Super High (min. 80–100 Mbps). Potvrdenie tlačidlom Start Export.",
    tut:{theory:"Export prekomponovaného videa má byť v kvalite vhodnej na ďalší strih. ProRes 422 je medzikodek s nízkou kompresiou, ktorý sa v Premiere Pro strihá plynulo. H.265 (HEVC) ušetrí miesto na disku. Snímková frekvencia zodpovedá zdroju a bitrate nastav na Super High (min. 80–100 Mbps).",imgs:[{"src": "./img/cv05-1.jpg", "cap": "Okno exportu v Insta360 Studio: typ exportu, rozlíšenie, kodek a bitrate."}, {"src": "./img/cv05-2.jpg", "cap": "Odporúčané nastavenie exportu pre plynulý prechod do Premiere Pro."}],steps:["Klikni na žlté tlačidlo Export v pravom dolnom rohu a zvoľ Reframed Video.", "Rozlíšenie nastav na 3840 × 2160 (16:9) alebo 1080 × 1920 (9:16 pre sociálne siete).", "Frame Rate nastav podľa zdrojového videa (napr. 30 alebo 60 fps).", "Encoding zvoľ ProRes 422 (alebo H.265 pri obmedzenom mieste na disku), bitrate Super High (min. 80–100 Mbps).", "Potvrď tlačidlom Start Export a súbor ulož do pracovného priečinka."],page:15,chapter:5}},
   {id:6,
    title:"Import a nastavenie VR sekvencie v Adobe Premiere Pro",
@@ -553,7 +549,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Sekvencia 1920 × 1080 alebo 3840 × 2160, 30 fps, Square Pixels", "Zásuvný modul GoPro FX Reframe / Insta360 Reframe aplikovaný na klip", "Projekcia nastavená: Input Equirectangular, Output Rectilinear", "Náhľad v Program Monitore funguje plynulo"],
    kw:["Premiere Pro", "sekvencia", "Reframe", "Equirectangular", "Rectilinear", "Effect Controls"],
-   ref:"Nový projekt v Premiere Pro, import vyexportovaných videí alebo ekvirektangulárnych ProRes súborov. Sekvencia 1920 × 1080 (alebo 3840 × 2160), 30 fps, Square Pixels. Efekt GoPro FX Reframe (alebo Insta360 Reframe) na klipe. V Effect Controls: Input Equirectangular, Output Rectilinear. Program Monitor v režime VR Video Display.",
    tut:{theory:"V Premiere Pro sa 360° video zobrazuje a prekomponuje pomocou zásuvného modulu (GoPro FX Reframe / Insta360 Reframe). Sekvencia musí mať správne rozlíšenie a 30 fps. V Effect Controls treba nastaviť projekciu: vstup Equirectangular, výstup Rectilinear.",imgs:[{"src": "./img/cv06-1.jpg", "cap": "Rozloženie Premiere Pro: Project Panel, Effect Controls a Program Monitor."}, {"src": "./img/cv06-2.jpg", "cap": "Príprava prostredia pre 360° video v Premiere Pro s oficiálnym plug-inom."}, {"src": "./img/cv06-3.jpg", "cap": "Effect Controls: projekcia Equirectangular → Rectilinear, parametre Yaw, Pitch, Roll a FOV."}],steps:["Spusti Premiere Pro, vytvor nový projekt a naimportuj vyexportované videá alebo ekvirektangulárne ProRes súbory.", "Vytvor novú sekvenciu: 1920 × 1080 (alebo 3840 × 2160), 30 fps, Square Pixels.", "V okne Effects vyhľadaj GoPro FX Reframe (alebo Insta360 Reframe) a aplikuj ho na klip.", "V Effect Controls nastav Input: Equirectangular a Output: Rectilinear."],page:17,chapter:6}},
   {id:7,
    title:"Pokročilý reframe, kľúčovanie a prechody v Premiere Pro",
@@ -570,7 +565,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Animácia parametrov Yaw a Pitch pomocou keyframes", "Aplikovaná vyhladená interpolácia (Ease In / Ease Out)", "Zapnuté rozostrenie pohybu (Motion Blur)", "Vytvorený plynulý prechod Whip Pan medzi dvoma klipmi"],
    kw:["Yaw", "Pitch", "keyframe", "Ease In/Out", "Motion Blur", "Whip Pan"],
-   ref:"Zapnúť stopky (keyframes) pri Yaw a Pitch na začiatku klipu. Po 2 s zmeniť Yaw o +180° (vznikne druhý keyframe). Temporal Interpolation → Ease In / Ease Out (pravý klik na keyframes). Whip Pan: na strihu medzi klipmi rýchla rotácia Yaw (+360°) so zapnutým Motion Blur.",
    tut:{theory:"Yaw (horizontálne otáčanie) a Pitch (vertikálne nakláňanie) animuješ v Effect Controls pomocou keyframes. Interpoláciou Ease In / Ease Out zjemníš rozbeh a dobeh pohybu. Whip Pan je rýchle otočenie (Yaw +360°) s Motion Blur na strihu medzi dvoma klipmi.",imgs:[{"src": "./img/cv07-1.jpg", "cap": "Pokročilý reframe: keyframes pre Yaw a Pitch, interpolácia Ease In/Out a prechod Whip Pan."}],steps:["Na začiatku klipu zapni stopky pri parametroch Yaw a Pitch.", "Posuň kurzor o 2 sekundy dopredu a zmeň Yaw o +180° — vznikne druhý keyframe.", "Označ keyframes, klikni pravým tlačidlom a zvoľ Temporal Interpolation → Ease In / Ease Out.", "Na strihu medzi dvoma klipmi nastav v prvom klipe rýchlu rotáciu Yaw (+360°) so zapnutým Motion Blur."],page:19,chapter:7}},
   {id:8,
    title:"Farebné korekcie (Lumetri Color) a práca so zvukom",
@@ -587,7 +581,6 @@ const EX=[
    criteria:CRIT,
    checklist:["LOG profil prevedený na Rec.709 (Input LUT, napr. Insta360_LOG_to_Rec709)", "Vyrovnaná expozícia, stiahnuté svetlá a vytiahnuté detaily zo tieňov", "Zvuková stopa vyčistená od šumu (Essential Sound → Dialogue → Reduce Noise)", "Zvuk normalizovaný na −23 LUFS"],
    kw:["Lumetri Color", "Input LUT", "Rec.709", "Essential Sound", "Reduce Noise", "LUFS"],
-   ref:"Lumetri Color → Basic Correction → Input LUT (napr. Insta360_LOG_to_Rec709). Úprava Exposure, Highlights (stiahnutie preexponovanej oblohy) a Shadows. V záložke Creative mierne zostrenie (Sharpen 15–20). Essential Sound: typ stopy Dialogue, Reduce Noise, normalizácia hlasitosti na −23 LUFS.",
    tut:{theory:"Insta360 LOG profil je plochý, preto ho treba pomocou LUT-u (napr. Insta360_LOG_to_Rec709) previesť do farebného priestoru Rec.709. Potom doladíš expozíciu, svetlá a tiene. V paneli Essential Sound odšumíš dialóg (Reduce Noise) a normalizuješ hlasitosť na −23 LUFS.",imgs:[{"src": "./img/cv08-1.jpg", "cap": "Lumetri Color a práca so zvukom: panely farby, kriviek a Essential Sound."}, {"src": "./img/cv08-2.jpg", "cap": "Očakávané výsledky a detail nastavení (pred a po úprave)."}],steps:["V paneli Lumetri Color → Basic Correction → Input LUT zvoľ originálny LUT pre Insta360 (napr. Insta360_LOG_to_Rec709).", "Uprav Exposure, Highlights (stiahni preexponovanú oblohu) a Shadows (vyrovnaj tmavé miesta).", "V záložke Creative pridaj mierne zostrenie (Sharpen 15–20).", "V paneli Essential Sound zvoľ typ stopy Dialogue, zapni Reduce Noise a nastav normalizáciu hlasitosti na −23 LUFS."],page:20,chapter:8}},
   {id:9,
    title:"Tímový projekt – akčné / naratívne video",
@@ -604,7 +597,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Úlohy v tíme rozdelené a zadokumentované (Režisér, Kameraman, Strihač / DIT)", "Nakrútený 360° záznam podľa scenára (jeden súvislý záber)", "Z jedného záberu vytvorené 2 odlišné 2D reframe verzie", "Odovzdaná tímová správa o realizácii"],
    kw:["tím", "scenár", "Režisér", "Kameraman", "Strihač", "reframe"],
-   ref:"Tím troch: Režisér (scenár, réžia, kontrola kompozície cez živý náhľad), Kameraman (kamera na tyči, odstupy), Strihač / DIT (správa súborov, import, reframe, montáž). Jeden súvislý 360° záber s akciou (napr. prenasledovanie). Z jedného originálneho súboru dve odlišné reframe verzie (napr. fokus na prenasledovateľa, fokus na unikajúceho). Tímová správa o realizácii.",
    tut:{theory:"Tímový projekt spája všetky doterajšie zručnosti. Režisér pripraví scenár a cez živý náhľad kontroluje kompozíciu. Kameraman vedie kameru na tyči a dodržiava odstupy. Strihač / DIT spravuje súbory, importuje, robí reframe a montáž. Z jedného 360° záberu vzniknú dve odlišné 2D verzie (napr. fokus na prenasledovateľa a na unikajúceho).",imgs:[{"src": "./img/cv09-1.jpg", "cap": "Tímová produkcia: rozdelenie rolí na pľaci a postprodukcia z jedného 360° súboru."}, {"src": "./img/cv09-2.jpg", "cap": "Pracovný postup tímu: záznam, dva reframe výstupy a finálna kontrola."}],steps:["Rozdeľte si úlohy: Režisér (scenár, réžia, kontrola kompozície), Kameraman (kamera a tyč, odstupy), Strihač / DIT (súbory, import, reframe, montáž).", "Nahrajte kompletnú akčnú sekvenciu (napr. prenasledovanie alebo prechod zložitým priestorom) na jeden súvislý 360° záber.", "Strihač z jedného originálneho súboru vytvorí 2 odlišné reframe verzie (fokus na prenasledovateľa a fokus na unikajúceho).", "Napíšte tímovú správu o realizácii a vložte ju do komentára."],page:22,chapter:9}},
   {id:10,
    title:"Finálny export, publikovanie a vyhodnotenie s AI protokolom",
@@ -621,7 +613,6 @@ const EX=[
    criteria:CRIT,
    checklist:["Finálny export z Premiere Pro: H.264 / MP4, Match Source – High bitrate (30–50 Mbps)", "Zvuk exportovaný ako AAC, 320 kbps, 48 kHz", "Protokol (komentár) obsahuje technické parametre záberu: FPS, rozlíšenie, profil", "Priložené snímky obrazovky z Insta360 Studio a Premiere Pro", "Priložený odkaz na vyexportované video na Google Drive"],
    kw:["H.264", "MP4", "bitrate", "AAC", "protokol", "export"],
-   ref:"Master Export v Premiere Pro: formát H.264 / MP4, preset Match Source – High bitrate (4K alebo 1080p, bitrate cieľ 30–50 Mbps), audio AAC 320 kbps 48 kHz. Protokol: technické parametre záberu (FPS, rozlíšenie, profil), snímky obrazovky z Insta360 Studio a Premiere Pro, odkaz na vyexportované video.",
    tut:{theory:"Finálny export z Premiere Pro uzatvára celý reťazec od nakrúcania po hotové video. Použi H.264 / MP4, preset Match Source – High bitrate (30–50 Mbps) a zvuk AAC 320 kbps, 48 kHz. Do komentára (protokolu) uveď technické parametre záberu, priložíš snímky obrazovky z Insta360 Studio a Premiere Pro a vložíš odkaz na video na Google Drive.",imgs:[{"src": "./img/cv10-1.jpg", "cap": "Schéma B — dátový workflow od nahrávania po finálny export."}, {"src": "./img/cv10-2.jpg", "cap": "Ukážka výsledkového okna s hodnotením a spätnou väzbou."}],steps:["V Premiere Pro urob Master Export: H.264 / MP4, Match Source – High bitrate (4K alebo 1080p, 30–50 Mbps), audio AAC 320 kbps, 48 kHz.", "Do komentára napíš protokol: technické parametre záberu (FPS, rozlíšenie, profil) a postup práce.", "Priprav snímky obrazovky z Insta360 Studio a Premiere Pro a priprav si odkaz na vyexportované video na Google Drive.", "Odovzdaj prácu tlačidlom Odovzdať a ohodnotiť a skontroluj spätnú väzbu."],page:24,chapter:10}}
 ];
 
@@ -656,17 +647,19 @@ function persist(){
 function ini(n){const p=(n||'??').trim().split(/\s+/);return p.length>=2?(p[0][0]+p[p.length-1][0]).toUpperCase():(n||'??').slice(0,2).toUpperCase()}
 function av(n,i){const c=AVC[i%AVC.length];return`<div class="avatar" style="background:${c.bg};color:${c.tc};" title="${n}">${ini(n)}</div>`}
 
+const GEX=()=>EX.filter(e=>!e.intro);  // hodnotené cvičenia (bez úvodu)
+
 function renderSidebar(){
   const el=document.getElementById('sidebar');if(!el)return;
   el.innerHTML=EX.map(ex=>{
     const sel=S.sel===ex.id?'sel':'';
     const last=S.subs.filter(s=>s.exId===ex.id).slice(-1)[0];
     const gb=last?`<span class="badge" style="background:${GBG[last.grade]};color:${GTC[last.grade]};font-size:10px;padding:2px 7px;border-radius:99px;font-weight:500;">Zn. ${last.grade}</span>`:'';
-    const tb=ex.team?`<span class="badge bt">${ex.defMode==='team'?'tím / solo':'solo / tím'}</span>`:`<span class="badge bs">solo</span>`;
+    const tb=ex.intro?`<span class="badge bs">úvod</span>`:ex.team?`<span class="badge bt">${ex.defMode==='team'?'tím / solo':'solo / tím'}</span>`:`<span class="badge bs">solo</span>`;
     return`<div class="ex-item ${sel}" onclick="selEx(${ex.id})">
       <div class="ex-dot" style="background:${ex.color};color:${ex.tc};"><i class="ti ${ex.ic}" style="font-size:13px;" aria-hidden="true"></i></div>
       <div class="ex-info">
-        <div class="ex-num">Cvičenie ${ex.id}</div>
+        <div class="ex-num">${ex.intro?'Úvod':'Cvičenie '+ex.id}</div>
         <div class="ex-name">${ex.short}</div>
         <div class="ex-badges">${tb}${gb}</div>
       </div>
@@ -736,9 +729,24 @@ function saveNoteHtml(status){
 }
 
 
+function renderIntro(ex){
+  const t=ex.tut||{};
+  document.getElementById('main-area').innerHTML=`
+  <div class="infobanner ib-purple" style="margin-bottom:1rem;"><div class="infobanner-icon"><i class="ti ti-info-circle" aria-hidden="true"></i></div><div class="infobanner-body"><strong>Úvod — neodovzdáva sa a nehodnotí.</strong> Hodnotia sa cvičenia 2 až 10. Tu si len prečítaš, čo treba urobiť raz a čo skontrolovať pred každým nahrávaním.</div></div>
+  <div style="font-size:17px;font-weight:500;margin-bottom:.4rem;">${ex.title}</div>
+  <div style="font-size:13.5px;color:var(--color-text-secondary);margin-bottom:1rem;">${ex.goal}</div>
+  <div class="tut-wrap"><div class="tut-body open">
+    <div class="tut-theory">${t.theory||''}</div>
+    ${(t.groups||[]).map(g=>`<div style="font-weight:500;margin:12px 0 6px;color:#3C3489;">${g.h}</div><div class="tut-steps">${g.steps.map((x,i)=>`<div class="tut-step"><span class="tut-step-n">${i+1}.</span><span>${x}</span></div>`).join('')}</div>`).join('')}
+    ${(t.imgs||[]).map(im=>`<div class="tut-img-wrap"><img src="${im.src}" alt="${esc(im.cap||'')}" class="tut-img" loading="lazy"><div class="tut-img-cap">${im.cap||''}</div></div>`).join('')}
+    <div class="tut-links">${t.page?`<a class="tut-book-link" href="${BOOK}#page=${t.page}" target="_blank" rel="noopener"><i class="ti ti-book-2" style="font-size:13px;" aria-hidden="true"></i>Podrobný výklad v učebnici</a>`:''}<a class="tut-book-link" href="${BOOK}" target="_blank" rel="noopener"><i class="ti ti-book" style="font-size:13px;" aria-hidden="true"></i>Celá učebnica (PDF) →</a></div>
+  </div></div>`;
+}
+
 function renderMain(){
   const ex=EX.find(e=>e.id===S.sel);
   if(!ex){document.getElementById('main-area').innerHTML=`<div class="hint-box"><i class="ti ti-hand-click" aria-hidden="true"></i>Vyber cvičenie zo zoznamu</div>`;return;}
+  if(ex.intro){renderIntro(ex);return;}
   const mode=S.mode[ex.id];const isTeam=mode==='team';
   const mbrs=S.members[ex.id]||[];
   const ck=S.checked[ex.id]||{};
@@ -873,6 +881,15 @@ function renderMain(){
         <div class="field-label"><i class="ti ti-notes" style="font-size:12px;" aria-hidden="true"></i>Komentár a popis postupu</div>
         <textarea placeholder="Opíš čo ${isTeam?'ste robili':'si robil/a'}, aké problémy ${isTeam?'ste riešili':'si riešil/a'} a ako ste ich vyriešili. Použi odborné pojmy (${ex.kw.slice(0,3).join(', ')}...)." oninput="S.comment[${ex.id}]=this.value;persist()">${S.comment[ex.id]||''}</textarea>
       </div>
+      <div class="field">
+        <div class="field-label"><i class="ti ti-lock" style="font-size:12px;" aria-hidden="true"></i>Osobný PIN <span style="font-weight:400;text-transform:none;letter-spacing:0;">(povinný, dostal/a si ho od učiteľa)</span></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+          <input type="password" inputmode="numeric" autocomplete="off" maxlength="4" id="pin-${ex.id}" placeholder="••••" style="max-width:110px;letter-spacing:4px;">
+          ${isTeam?`<select id="by-${ex.id}" onfocus="fillBy(${ex.id})" style="max-width:260px;"><option value="">Kto z tímu odovzdáva…</option></select>`:''}
+        </div>
+        ${isTeam?'<div style="font-size:11.5px;color:var(--color-text-secondary);margin-top:4px;">Pri tíme zadáva PIN ten člen, ktorý odovzdáva. Odovzdanie platí celému tímu a vidno, kto ho urobil.</div>':''}
+        <div style="font-size:11.5px;color:var(--color-text-secondary);margin-top:4px;">Spolupráca je v poriadku, odovzdať však treba vlastnú prácu a postup musíš vedieť vysvetliť. Odovzdania sa porovnávajú a náhodne sa môžeme opýtať na postup.</div>
+      </div>
       <div class="btn-row">
         <button class="btn-p" id="sbtn-${ex.id}" onclick="submitWork(${ex.id})"><i class="ti ti-send" style="font-size:13px;" aria-hidden="true"></i>Odovzdať a ohodnotiť</button>
         <button class="btn-s" onclick="resetF(${ex.id})">Vymazať</button>
@@ -979,6 +996,13 @@ function evidenceFallback(ex,ckN,ups,comment,ckT){
   };
 }
 
+function fillBy(id){
+  const sel=document.getElementById('by-'+id);if(!sel)return;
+  const cur=sel.value;
+  const rows=(S.members[id]||[]).filter(m=>m.sid);
+  sel.innerHTML='<option value="">Kto z tímu odovzdáva…</option>'+rows.map(m=>`<option value="${m.sid}" ${m.sid===cur?'selected':''}>${esc((studentById(m.sid)||{}).name||'')}</option>`).join('');
+}
+
 async function submitWork(id){
   const ex=EX.find(e=>e.id===id);
   const mode=S.mode[id];const isTeam=mode==='team';
@@ -998,6 +1022,12 @@ async function submitWork(id){
   if(ups.length===0){alert("Musíš priložiť aspoň jeden súbor (napr. screenshot z Insta360 Studio alebo Premiere Pro, prípadne video) — bez neho sa práca nedá odovzdať. Samotné zaškrtnutie Selfchecku nie je dôkaz o vykonanej práci.");return;}
   if(!comment||comment.trim().length<15){alert("Doplň, prosím, aspoň krátky komentár (min. cca 15 znakov) o tom, čo a ako si robil — inak AI nemá podľa čoho overiť, že Selfcheck zodpovedá realite.");return;}
 
+  const pinEl=document.getElementById(`pin-${id}`);const pin=(pinEl?pinEl.value:'').trim();
+  if(!/^\d{4}$/.test(pin)){alert("Zadaj svoj 4-ciferný osobný PIN (dostaneš ho od učiteľa).");return;}
+  const byEl=document.getElementById(`by-${id}`);const by=isTeam?(byEl?byEl.value:''):sids[0];
+  if(!by||!sids.includes(by)){alert("Vyber, kto z tímu odovzdáva (a zadaj jeho PIN).");return;}
+  if(pinEl)pinEl.value='';  // PIN sa nikam neukladá a po odoslaní sa z poľa maže
+
   const btn=document.getElementById(`sbtn-${id}`);if(btn)btn.disabled=true;
   const evalEl=document.getElementById(`eval-${id}`);
   if(evalEl)evalEl.innerHTML=`<div class="eval-load"><div class="spin"></div><span>AI hodnotí ${isTeam?'tímovú prácu':'individuálnu prácu'}…</span></div>`;
@@ -1005,83 +1035,23 @@ async function submitWork(id){
   const imageFiles=ups.filter(f=>f.kind==='image');
   const otherFiles=ups.filter(f=>f.kind!=='image');
 
-  // Systémový prompt je rozdelený na dva bloky kvôli Anthropic prompt cachingu:
-  // 1) spoločné pravidlá hodnotenia — identické pre všetky cvičenia aj odovzdania,
-  //    preto sa označujú cache_control (Anthropic si ich "zapamätá" na serveri
-  //    a pri ďalších requestoch sa už neúčtujú ako plný vstupný token náklad),
-  // 2) malý premenlivý blok — tímové/individuálne hodnotenie a JSON schéma
-  //    s kritériami konkrétneho cvičenia (mení sa cvičenie od cvičenia).
-  const sysCommon=`Si prísny, ale spravodlivý učiteľ odboru Multimédiá (nakrúcanie 360° videa kamerou Insta360, spracovanie v Insta360 Studio a strih v Adobe Premiere Pro) na strednej odbornej škole. Hodnotíš odovzdané cvičenie formatívne podľa pevnej rubriky. Zaškrtnutý Selfcheck je len tvrdenie žiaka, nie dôkaz — vysoké skóre nikdy nedáš iba na jeho základe.
+  // Prompt, rubrika, model aj limity sú na serveri (api/_prompt.js). Prehliadač posiela len údaje žiaka.
 
-HODNOTIACE KRITÉRIÁ (rovnaké pre všetky cvičenia, spolu 100 b.):
-- tech (max 35): technické zvládnutie — správne nastavenia a postup podľa zadania (rozlíšenie, stabilizácia, kodek, projekcia, parametre a pod.).
-- key (max 25): kvalita a kompozícia — čo je SKUTOČNE vidieť na priložených obrázkoch (kompozícia, stabilita, línia švu, plynulosť reframingu, farby).
-- flow (max 20): postup a workflow — logická nadväznosť krokov a to, či je Selfcheck podložený dôkazom.
-- doc (max 20): protokol a dokumentácia — konkrétnosť komentára (presné hodnoty, názvy nastavení, kroky) a úplnosť priložených screenshotov.
-
-PRAVIDLÁ DÔKAZNOSTI:
-1. Položka Selfchecku získa vysoké body len vtedy, ak ju podporuje priložený obrázok (skutočne si ho pozri) ALEBO konkrétny komentár s presnými hodnotami, nastaveniami a krokmi. Samotné zaškrtnutie bez podloženia hodnoť v kritériu flow najviac na 40 % jeho maxima.
-2. Obrázky nasledujú v správe. Hodnoť len to, čo na nich naozaj vidíš. Obrázok, ktorý zjavne nesúvisí so zadaním, nepočítaj ako dôkaz a napíš to.
-3. Videá a iné súbory NEVIDÍŠ. Ak sú priložené iba také súbory, kritérium key nesmie presiahnuť 10 b. a v spätnej väzbe jasne uveď, že obsah videa nebol technicky overený.
-4. Nikdy si nevymýšľaj hodnoty, časy, rozlíšenia ani nastavenia, ktoré nie sú v komentári ani na obrázku. Referenčné údaje k cvičeniu slúžia len na overenie správnosti toho, čo žiak uviedol alebo ukázal — nepripisuj mu ich, ak ich nedoložil.
-5. Komentár, ktorý len prepisuje položky Selfchecku bez vlastných hodnôt, hodnoť v kritériu doc najviac 8 b.
-6. Čestne priznané nesplnené položky penalizuj len prirodzene (chýbajúci bod), nie navyše.
-7. Hodnoť presne a bez zaokrúhľovania nahor: „total“ je súčet štyroch kritérií. Známka zodpovedá bodom: 86–100 = 1, 70–85 = 2, 56–69 = 3, 40–55 = 4, 0–39 = 5.
-
-JAZYK A TÓN SPÄTNEJ VÄZBY (dôležité):
-- Píš výlučne spisovnou slovenčinou (nie češtinou) s úplnou diakritikou (ä, č, ď, ĺ, ľ, ň, ô, š, ť, ž). Pozor na české slová: používaj „ak“ (nie „pokud“), „tiež“ (nie „taky“), „predovšetkým“ (nie „především“), „ďalej“ (nie „dále“), „tu“ (nie „zde“), „napríklad“, „aby“, „pretože“.
-- Odborné slová píš po slovensky: záber, snímka obrazovky, súbor, priečinok, časová os, snímková frekvencia, kľúčový snímok, rozlíšenie, vyváženie bielej, zošitie (spájanie) švov. Názvy programov, funkcií a panelov nechaj v pôvodnom znení (Insta360 Studio, Reframe, Keyframe, Horizon Lock, FlowState, Lumetri Color, Essential Sound, Deep Track, Effect Controls).
-- Pri jednotlivcovi tykaj („máš“, „skús“, „doplň“), pri tíme vykaj v množnom čísle („máte“, „skúste“, „doplňte“). Vyhýbaj sa slovesným tvarom s rodovou koncovkou (napr. „urobil/a“) — formuluj bezrodovo („Podarilo sa ti…“, „V komentári chýba…“, „Práca obsahuje…“).
-- Čísla a jednotky: desatinná čiarka a medzera pred jednotkou alebo percentom („0,5 m“, „30 fps“, „80 %“); technické označenia nechaj tak, ako sú (5.7K, H.265, −23 LUFS).
-- Píš krátke, jasné vety. Tón podporujúceho kouča: pokojne a konkrétne pomenuj, čo je dobré, čo chýba a čo urobiť nabudúce — bez kapitálok, výkričníkov a dramatických slov. Aj pri slabej práci buď vecný a povzbudivý.
-- Pred odpoveďou si text potichu skontroluj (gramatika, y/i, mäkčene, dĺžne, české slová) a oprav ho.
-
-FORMÁT ODPOVEDE: výhradne jeden platný JSON objekt, bez backticks, bez textu pred ním alebo za ním, v jednom riadku:
-{"grade":2,"total":78,"criteria":{"tech":0,"key":0,"flow":0,"doc":0},"strengths":"...","improvements":"...","summary":"..."}
-- „criteria“ sú body z maxím tech 35, key 25, flow 20, doc 20.
-- „summary“: 1–2 vety (do 35 slov). „strengths“: 1–2 vety. „improvements“: 2–3 vety s konkrétnymi krokmi. Texty bez zalomení riadkov a bez rovných úvodzoviek (")  — na citáty použi „ “.`;
-
-  const teamPrompt=isTeam?`Ide o tímovú prácu — oslovuj tím vykaním v množnom čísle. Hodnotenie je spoločné pre celý tím, členov nehodnoť samostatne.
-Roly tímu pri tomto cvičení: ${(ex.plan||[]).map(p=>`${p.r} — ${p.t}`).join('; ')}.
-V kritériu flow zohľadni aj to, či komentár zachytáva, kto z tímu čo urobil, a či je rozdelenie úloh rozumné. Ak komentár rozdelenie úloh vôbec neuvádza, kritérium flow hodnoť najviac na 70 % jeho maxima. Kritériá tech, key a doc hodnoť podľa dôkazov rovnako ako pri jednotlivcovi.`:'';
-  const sysVariable=`${isTeam?teamPrompt:'Ide o individuálnu prácu — oslovuj žiaka tykaním a hodnoť samostatné zvládnutie postupu.'}
-Cvičenie ${ex.id}: ${ex.title}
-Referenčné údaje k tomuto cvičeniu (podľa učebnice; slúžia len na overenie správnosti): ${ex.ref}`;
-
-  const sys=[
-    {type:"text",text:sysCommon,cache_control:{type:"ephemeral"}},
-    {type:"text",text:sysVariable}
-  ];
-
-  const checklistText=`Cvičenie ${id}: ${ex.title}
-Zadanie: ${ex.goal}
-Typ: ${isTeam?`Tím (${mbrs.length} členov: ${mbrs.map(m=>m.name+(m.role?` (${m.role})`:'')).join(', ')})`:`Individuálne (${names})`}
-Selfcheck (POZOR: toto je len tvrdenie žiaka, nie overený fakt): ${ckN}/${items.length}
-${items.map((t,i)=>`${ck[i]?'✓ (tvrdí, že splnené)':'✗ (nesplnené)'} ${t}`).join('\n')}
-Priložené obrázky/screenshoty (${imageFiles.length}): ${imageFiles.length?imageFiles.map(f=>f.name).join(', ')+' — tieto obrázky nasledujú nižšie v správe, skutočne si ich pozri':'žiadne'}
-Priložené videá a iné neanalyzovateľné súbory (${otherFiles.length}): ${otherFiles.length?otherFiles.map(f=>`${f.name} [${fileKindLabel(f).split(' — ')[0]}]`).join(', '):'žiadne'} — obsah týchto súborov NEVIDÍŠ, hodnoť ich len ako formálny dôkaz existencie.
-Komentár žiaka: ${comment}
-
-Over, či je komentár a Selfcheck reálne podložený, a hodnoť presne podľa pravidiel v systémovej správe. Odpovedz po slovensky.`;
-
-  const userContent=[{type:"text",text:checklistText}];
-  imageFiles.forEach(f=>{
-    userContent.push({type:"image",source:{type:"base64",media_type:f.mime||"image/jpeg",data:f.base64}});
-  });
 
   const roles={};if(isTeam)rows.forEach(m=>{if(m.role)roles[m.sid]=m.role;});
-  const meta={classId:S.cfg.cls.id,code:normCode(S.code),exId:id,members:sids,roles,ckN,ckT:items.length,fc:ups.length,comm:comment,link:(S.link[id]||'').trim()};
+  const images=imageFiles.map(f=>({mime:f.mime||'image/jpeg',data:f.base64}));
+  const checks=items.map((_,i)=>!!ck[i]);
+  const meta={classId:S.cfg.cls.id,code:normCode(S.code),exId:id,members:sids,by,pin,roles,checks,comm:comment,link:(S.link[id]||'').trim(),files:ups.map(f=>({name:f.name,kind:f.kind}))};
   // Kontrola veľkosti požiadavky (Vercel: max. ~4,5 MB). Ak by bola väčšia, odošle sa menej obrázkov.
-  let imgSize=0;
-  for(let i=userContent.length-1;i>=1;i--){imgSize+=userContent[i].source.data.length;}
-  while(userContent.length>2&&imgSize+(comment||'').length>MAX_PAYLOAD_CHARS){imgSize-=userContent.pop().source.data.length;}
+  let imgSize=images.reduce((n,i)=>n+i.data.length,0);
+  while(images.length>1&&imgSize+(comment||'').length>MAX_PAYLOAD_CHARS){imgSize-=images.pop().data.length;}
   let saveStatus='failed';  // saved | nodb | pending | failed
   let p;
   try{
-    const r=await fetch("/api/evaluate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({system:sys,messages:[{role:"user",content:userContent}],meta})});
+    const r=await fetch("/api/evaluate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({meta,images})});
     if(!r.ok){
       const eb=await r.json().catch(()=>({}));
-      if(r.status===400||r.status===409){
+      if(r.status===400||r.status===403||r.status===409||r.status===429||(r.status===500&&/PIN/.test(eb.error||''))){
         // chyba odovzdania (napr. zmenená trieda) — nehodnotiť lokálne, nech to žiak opraví
         alert(eb.error||"Odovzdanie sa nepodarilo.");
         if(btn)btn.disabled=false;if(evalEl)evalEl.innerHTML='';
@@ -1201,10 +1171,107 @@ function cellFor(sid,exId){
   if(best){grade=best.grade;total=best.total;state='ok';}
   else if(cands.length)state='pending';
   if(ovr){grade=ovr.grade;state='ok';}
-  return{grade,total,state,ovr,cands,multi:cands.length>1,team:!!(bestRec&&bestRec.members.length>1)};
+  return{grade,total,state,ovr,cands,multi:cands.length>1,review:cands.some(r=>(r.attempts||[]).some(a=>a.review)),sim:cands.some(r=>(r.attempts||[]).some(a=>a.simFlag)),oral:((T.data&&T.data.oral||{})[`${sid}|${exId}`]||{}).result||null,team:!!(bestRec&&bestRec.members.length>1)};
 }
 
 function studentsOf(cls){return cls.students.filter(s=>s.name);}
+
+
+/* ---------- ústne preskúšanie (učiteľ) ---------- */
+function openOralDialog(){
+  const opts=GEX().map(e=>`<option value="${e.id}">${e.id}. ${esc(e.short)}</option>`).join('');
+  pinModal(`<div style="font-size:15px;font-weight:500;margin-bottom:6px;">Ústne preskúšanie — ${esc(T.data.cls.name)}</div>
+    <div style="font-size:12.5px;color:#6B7280;margin-bottom:10px;">Vylosuje žiakov a pripraví tri otázky z ich vlastnej práce. Odovzdania označené 🔁 alebo 🚩 majú pri losovaní prednosť. Kto prácu vytvoril, vie vysvetliť postup. Pomoc od spolužiaka je v poriadku, ak ho žiak pochopil.</div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-bottom:12px;">
+      <label style="font-size:12px;">Cvičenie<br><select id="or-ex">${opts}</select></label>
+      <label style="font-size:12px;">Koľko žiakov<br><input type="number" id="or-n" value="3" min="1" max="6" style="width:70px;"></label>
+      <label style="font-size:12px;">Známka najviac<br><select id="or-g">${[1,2,3,4,5].map(g=>`<option ${g===2?'selected':''}>${g}</option>`).join('')}</select></label>
+      <button class="btn-p" type="button" style="padding:9px 14px;font-size:13px;" onclick="oralPick()">Vylosovať</button>
+      <button class="btn-s" type="button" onclick="closePinModal()">Zavrieť</button></div>
+    <div id="or-out"></div>`);
+}
+async function oralPick(){
+  const out=document.getElementById('or-out');if(!out)return;
+  out.innerHTML='<div style="font-size:13px;color:#6B7280;">Losujem a pripravujem otázky…</div>';
+  try{
+    const r=await tApi('oralPick',{classId:T.data.cls.id,exId:document.getElementById('or-ex').value,n:document.getElementById('or-n').value,maxGrade:document.getElementById('or-g').value});
+    window.__oral=r;renderOral(r);
+  }catch(e){out.innerHTML=`<div class="save-note sn-bad">${esc(e.message)}</div>`;}
+}
+function renderOral(r){
+  const out=document.getElementById('or-out');if(!out)return;
+  if(!r.picked.length){out.innerHTML='<div style="font-size:13.5px;">Nikto nevyhovuje (žiadne odovzdanie s touto známkou, alebo už boli všetci preskúšaní).</div>';return;}
+  const done=T.data.oral||{};
+  out.innerHTML=`<div style="font-size:12.5px;color:#6B7280;margin-bottom:8px;">Cvičenie ${r.exId}: ${esc(r.exTitle)}. Vyžrebovaných ${r.picked.length} z ${r.eligible} vhodných.</div>`+
+  r.picked.map(p=>{const d=done[`${p.id}|${r.exId}`];return`<div style="border:.5px solid #C9C5DE;border-radius:10px;padding:10px 12px;margin-bottom:10px;" id="orc-${p.id}">
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><strong>${esc(p.name)}</strong><span style="font-size:12px;color:#6B7280;">známka ${p.grade}</span>${p.flagged?'<span title="mal 🔁 alebo 🚩">🔁🚩</span>':''}${p.team?`<span style="font-size:12px;color:#6B7280;">tím: ${p.team.map(esc).join(', ')}</span>`:''}<span id="orr-${p.id}" style="margin-left:auto;font-size:12.5px;">${d?(d.result==='ok'?'🗣✔ zvládol/la':'🗣✖ nezvládol/la'):''}</span></div>
+    <ol style="margin:8px 0 6px 18px;padding:0;font-size:13.5px;">${p.questions.map(q=>`<li style="margin-bottom:4px;">${esc(q.q)}<details><summary style="font-size:12px;">očakávaná odpoveď</summary><div style="font-size:12.5px;color:#085041;background:#E1F5EE;border-radius:6px;padding:5px 8px;">${esc(q.a)}</div></details></li>`).join('')}</ol>
+    ${p.aiErr?`<div style="font-size:11.5px;color:#BA7517;">Otázky sú všeobecné (AI: ${esc(p.aiErr)}).</div>`:''}
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;"><input type="text" id="orn-${p.id}" maxlength="300" placeholder="Poznámka" value="${esc(d?d.note:'')}" style="flex:1;min-width:140px;"><button class="btn-s" type="button" onclick="oralSave('${p.id}','${r.exId}','ok')">✔ Zvládol/la</button><button class="btn-s" type="button" onclick="oralSave('${p.id}','${r.exId}','fail')">✖ Nezvládol/la</button><button class="btn-s" type="button" onclick="oralSave('${p.id}','${r.exId}',null)">Zrušiť</button></div></div>`}).join('')+
+  `<div style="display:flex;gap:8px;margin-top:6px;"><button class="btn-s" type="button" onclick="printOral()">Vytlačiť lístky</button></div><div style="font-size:11.5px;color:#6B7280;margin-top:6px;">Ak žiak postup nezvládol, zváž ručnú úpravu známky kliknutím na jeho bunku v tabuľke.</div>`;
+}
+async function oralSave(sid,exId,result){
+  try{
+    const note=(document.getElementById('orn-'+sid)||{}).value||'';
+    await tApi('oralResult',{classId:T.data.cls.id,studentId:sid,exId,result,note});
+    await loadTeacher(T.data.cls.id);
+    const el=document.getElementById('orr-'+sid);if(el)el.textContent=result==='ok'?'🗣✔ zvládol/la':result==='fail'?'🗣✖ nezvládol/la':'';
+  }catch(e){alert(e.message);}
+}
+function printOral(){
+  const r=window.__oral;if(!r)return;
+  const w=window.open('','_blank');if(!w){alert('Prehliadač zablokoval nové okno.');return;}
+  w.document.write('<!doctype html><meta charset="utf-8"><title>Ústne preskúšanie</title><style>body{font-family:sans-serif;font-size:14px}.c{border:1px solid #888;padding:10px 14px;margin:0 0 14px;page-break-inside:avoid}.a{color:#085041;font-size:12px}</style>'+
+    r.picked.map(p=>`<div class="c"><b>${esc(p.name)}</b> · cvičenie ${esc(r.exId)} · známka ${p.grade}<ol>${p.questions.map(q=>`<li>${esc(q.q)}<div class="a">Očakávané: ${esc(q.a)}</div></li>`).join('')}</ol>Zvládol/la: ☐ áno &nbsp; ☐ nie &nbsp; Poznámka: ______________________</div>`).join(''));
+  w.document.close();w.focus();w.print();
+}
+
+/* ---------- PIN-y žiakov (učiteľ) ---------- */
+function pinModal(html){
+  let m=document.getElementById('pin-modal');
+  if(!m){m=document.createElement('div');m.id='pin-modal';m.style.cssText='position:fixed;inset:0;background:rgba(38,33,92,.55);display:flex;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow:auto;z-index:1000;';m.onclick=e=>{if(e.target===m)closePinModal();};document.body.appendChild(m);}
+  m.innerHTML=`<div style="background:#fff;border-radius:14px;padding:18px 20px;max-width:580px;width:100%;">${html}</div>`;
+}
+function closePinModal(){const m=document.getElementById('pin-modal');if(m)m.remove();window.__pins=null;}
+function openPinDialog(){
+  const d=T.data,cls=d.cls,has=d.pinHas||{},studs=studentsOf(cls),missing=studs.filter(s=>!has[s.id]).length;
+  const td='padding:4px 6px;border-bottom:.5px solid #E4E1F0;';
+  pinModal(`<div style="font-size:15px;font-weight:500;margin-bottom:6px;">PIN-y žiakov — ${esc(cls.name)}</div>
+    <div style="font-size:12.5px;color:#6B7280;margin-bottom:10px;">Žiaci bez PIN-u: <b>${missing}</b> z ${studs.length}. PIN sa zobrazí len raz, v databáze ostane iba hash. Ak ho žiak zabudne, vytvor mu nový. PIN platí vo všetkých projektoch, ktoré zdieľajú túto databázu.</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+      <button class="btn-p" type="button" style="padding:9px 14px;font-size:13px;" onclick="genPins('missing')">Vytvoriť chýbajúce PIN-y</button>
+      <button class="btn-s" type="button" onclick="if(confirm('Všetky doterajšie PIN-y prestanú platiť. Pokračovať?'))genPins('all')">Nové PIN-y pre všetkých</button>
+      <button class="btn-s" type="button" onclick="closePinModal()">Zavrieť</button></div>
+    <table style="width:100%;border-collapse:collapse;font-size:13px;">${studs.map(s=>`<tr><td style="${td}">${esc(s.name)}</td><td style="${td}">${has[s.id]?'✔ má PIN':'<span style="color:#A32D2D;">chýba</span>'}</td><td style="${td}text-align:right;"><button class="btn-s" type="button" style="padding:3px 10px;" onclick="genPins('one','${s.id}')">Nový PIN</button></td></tr>`).join('')}</table>`);
+}
+async function genPins(mode,sid){
+  try{const r=await tApi('pinsGen',{classId:T.data.cls.id,mode,studentId:sid});await loadTeacher(T.data.cls.id);showPins(r);}
+  catch(e){alert(e.message);}
+}
+function showPins(r){
+  if(!r.pins.length){pinModal('<div style="font-size:14px;margin-bottom:12px;">Všetci žiaci už majú PIN. Ak chceš nový, použi „Nový PIN“ pri žiakovi.</div><button class="btn-s" type="button" onclick="closePinModal()">Zavrieť</button>');return;}
+  window.__pins=r;
+  const td='padding:5px 8px;border-bottom:.5px solid #E4E1F0;';
+  pinModal(`<div style="font-size:15px;font-weight:500;margin-bottom:6px;">Nové PIN-y — ${esc(r.className)}</div>
+    <div class="save-note sn-bad" style="margin-bottom:10px;">Zobrazia sa len teraz. Vytlač ich alebo stiahni a až potom okno zatvor. Žiakom ich odovzdaj osobne.</div>
+    <table style="width:100%;border-collapse:collapse;font-size:14px;">${r.pins.map(p=>`<tr><td style="${td}">${esc(p.name)}</td><td style="${td}font-family:monospace;font-size:18px;letter-spacing:4px;text-align:right;">${esc(p.pin)}</td></tr>`).join('')}</table>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;"><button class="btn-p" type="button" style="padding:9px 14px;font-size:13px;" onclick="printPins()">Vytlačiť lístky</button><button class="btn-s" type="button" onclick="pinsCsv()">Stiahnuť CSV</button><button class="btn-s" type="button" onclick="closePinModal()">Zavrieť</button></div>`);
+}
+function printPins(){
+  const r=window.__pins;if(!r)return;const code=(T.data.cls&&T.data.cls.code)||'';
+  const w=window.open('','_blank');if(!w){alert('Prehliadač zablokoval nové okno. Povoľ vyskakovacie okná alebo použi CSV.');return;}
+  w.document.write(`<!doctype html><meta charset="utf-8"><title>PIN-y</title><style>body{font-family:sans-serif}.c{display:inline-block;width:46%;margin:1%;border:1px dashed #888;padding:10px 12px;box-sizing:border-box}.p{font:bold 26px monospace;letter-spacing:6px}</style>`+
+    r.pins.map(p=>`<div class="c"><div>${esc(r.className)} · <b>${esc(p.name)}</b></div><div>Kód triedy: <b>${esc(code)}</b></div><div>Tvoj osobný PIN:</div><div class="p">${esc(p.pin)}</div><div style="font-size:11px;color:#555">Nikomu ho nedávaj.</div></div>`).join(''));
+  w.document.close();w.focus();w.print();
+}
+function pinsCsv(){
+  const r=window.__pins;if(!r)return;const code=(T.data.cls&&T.data.cls.code)||'';
+  const q=v=>'"'+String(v).replace(/"/g,'""')+'"';
+  const txt='\ufeff'+['Meno;PIN;Trieda;Kód triedy',...r.pins.map(p=>[p.name,p.pin,r.className,code].map(q).join(';'))].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/csv;charset=utf-8'}));a.download='pin-y-'+String(r.className).replace(/[^a-zA-Z0-9]+/g,'-')+'.csv';document.body.appendChild(a);a.click();a.remove();
+}
+
+
 
 function renderTeacher(){
   const root=document.getElementById('t-root');if(!root)return;
@@ -1234,6 +1301,8 @@ function renderTeacher(){
       <button class="btn-s" type="button" onclick="loadTeacher()"><i class="ti ti-refresh"></i> Obnoviť</button>
       <button class="btn-p" type="button" style="padding:9px 16px;font-size:13px;" onclick="openClassDialog('new')"><i class="ti ti-users-plus"></i> Nová trieda</button>
       ${d.cls?`<button class="btn-s" type="button" onclick="openClassDialog('edit')"><i class="ti ti-edit"></i> Upraviť zoznam</button>`:''}
+      ${d.cls?`<button class="btn-s" type="button" onclick="openOralDialog()"><i class="ti ti-microphone"></i> Ústne preskúšanie</button>`:''}
+      ${d.cls?`<button class="btn-s" type="button" onclick="openPinDialog()"><i class="ti ti-lock"></i> PIN-y žiakov${(()=>{const m=studentsOf(d.cls).filter(x=>!(d.pinHas||{})[x.id]).length;return m?` <span style="color:#A32D2D;">(chýba ${m})</span>`:'';})()}</button>`:''}
       ${d.cls&&d.cls.id!==d.activeId?`<button class="btn-s" type="button" onclick="setActiveClass()"><i class="ti ti-check"></i> Nastaviť ako aktívnu</button>`:''}
       ${d.cls?`<button class="btn-s" type="button" onclick="exportCsv()"><i class="ti ti-file-spreadsheet"></i> Export do CSV</button>`:''}
       <button class="btn-s" type="button" onclick="teacherLogout()"><i class="ti ti-logout"></i> Odhlásiť</button>
@@ -1250,12 +1319,12 @@ function renderTeacher(){
   let done=0,sumG=0;
   const rows=studs.map((s,i)=>{
     let myDone=0,mySum=0;
-    const tds=EX.map(ex=>{
+    const tds=GEX().map(ex=>{
       const c=cellFor(s.id,ex.id);
       let inner;
       if(c.state==='ok'&&c.grade){
         myDone++;mySum+=c.grade;done++;sumG+=c.grade;
-        const sub=[c.ovr?'✎':'',c.multi?'⚠':'',c.team?'👥':''].filter(Boolean).join(' ');
+        const sub=[c.ovr?'✎':'',c.multi?'⚠':'',c.review?'🚩':'',c.sim?'🔁':'',c.oral==='ok'?'🗣✔':c.oral==='fail'?'🗣✖':'',c.team?'👥':''].filter(Boolean).join(' ');
         inner=`<span style="color:${GTC[c.grade]};">${c.grade}</span>${sub?`<span class="mx-sub">${sub}</span>`:''}`;
       }else if(c.state==='pending'){inner='<span class="mx-pend">…</span>';}
       else{inner='<span class="mx-none">–</span>';}
@@ -1263,17 +1332,17 @@ function renderTeacher(){
       return`<td class="mx-c" title="${tip}" onclick="openCell('${s.id}',${ex.id})">${inner}</td>`;
     }).join('');
     const avg=myDone?(mySum/myDone).toFixed(1):'–';
-    return`<tr><td class="mx-n">${i+1}</td><td class="mx-name">${esc(s.name)}</td>${tds}<td class="mx-sum">${myDone}/${EX.length}</td><td class="mx-sum" style="color:var(--color-text-primary);">${avg}</td></tr>`;
+    return`<tr><td class="mx-n">${i+1}</td><td class="mx-name">${esc(s.name)}</td>${tds}<td class="mx-sum">${myDone}/${GEX().length}</td><td class="mx-sum" style="color:var(--color-text-primary);">${avg}</td></tr>`;
   }).join('');
 
   const classAvg=done?(sumG/done).toFixed(1):'–';
   const stats=`<div class="stat-grid">
       <div class="stat"><div class="slbl">Žiaci v triede</div><div class="sval">${studs.length}</div></div>
-      <div class="stat"><div class="slbl">Vyplnené bunky</div><div class="sval">${done}<span style="font-size:13px;font-weight:400;"> / ${studs.length*EX.length}</span></div></div>
+      <div class="stat"><div class="slbl">Vyplnené bunky</div><div class="sval">${done}<span style="font-size:13px;font-weight:400;"> / ${studs.length*GEX().length}</span></div></div>
       <div class="stat"><div class="slbl">Priemerná známka</div><div class="sval">${classAvg}</div></div>
     </div>`;
-  const legend=`<div style="font-size:11.5px;color:var(--color-text-secondary);margin:-6px 0 14px;">Klikni na bunku pre detail, komentár žiaka a ručnú zmenu známky. &nbsp; ✎ ručne upravená &nbsp; ⚠ viac odovzdaní toho istého cvičenia &nbsp; ★ najlepší pokus (z neho je známka) &nbsp; 👥 tímová práca &nbsp; … čaká na ručné hodnotenie</div>`;
-  const heads=EX.map(ex=>`<th title="${esc(ex.short)}">${ex.id}</th>`).join('');
+  const legend=`<div style="font-size:11.5px;color:var(--color-text-secondary);margin:-6px 0 14px;">Klikni na bunku pre detail, komentár žiaka a ručnú zmenu známky. &nbsp; ✎ ručne upravená &nbsp; ⚠ viac odovzdaní toho istého cvičenia &nbsp; 🚩 pokus o ovplyvnenie AI (výsledok obmedzený) &nbsp; 🔁 podobné odovzdanie iného žiaka alebo tímu &nbsp; 🗣✔/🗣✖ ústne preskúšanie &nbsp; ★ najlepší pokus (z neho je známka) &nbsp; 👥 tímová práca &nbsp; … čaká na ručné hodnotenie</div>`;
+  const heads=GEX().map(ex=>`<th title="${esc(ex.short)}">${ex.id}</th>`).join('');
   root.innerHTML=toolbar+stats+legend+`<div class="mx-wrap"><table class="mx">
       <thead><tr><th>#</th><th style="text-align:left;">Žiak</th>${heads}<th>Hotovo</th><th>Priem.</th></tr></thead>
       <tbody>${rows}</tbody></table></div>`;
@@ -1292,7 +1361,7 @@ function openCell(sid,exId){
     const roles=[...rec.attempts].reverse().map(a=>a.roles).find(Boolean)||{};
     const members=rec.members.map(id=>esc(nameOf(id))+(roles[id]?` <em style="color:var(--color-text-tertiary);">(${esc(roles[id])})</em>`:'')).join(', ');
     const attBody=a=>a.pending?'':`<div class="rs" style="margin:6px 0;"><div class="rst">Zhrnutie AI</div><p>${esc(a.summary)}</p></div><div class="rs rs-g"><div class="rst">Silné stránky</div><p>${esc(a.strengths)}</p></div><div class="rs rs-r"><div class="rst">Na zlepšenie</div><p>${esc(a.improvements)}</p></div>${a.comm?`<div class="rs"><div class="rst">Komentár žiaka k tomuto pokusu</div><p style="white-space:pre-wrap;">${esc(a.comm)}</p></div>`:''}`;
-    const atts=[...rec.attempts].reverse().map(a=>`<details class="att-d"><summary class="att-row" style="cursor:pointer;"><span>${esc(a.date)} ${esc(a.time)}</span><span>${a.pending?'<em style="color:#BA7517;">čaká na ručné hodnotenie</em>'+(a.err?` <span style="color:#A32D2D;font-size:11px;">(${esc(a.err)})</span>`:''):`${a.total} b. · známka <strong style="color:${GTC[a.grade]};">${a.grade}</strong>${a===best?' ★':''}`}</span></summary>${attBody(a)}</details>`).join('');
+    const atts=[...rec.attempts].reverse().map(a=>`<details class="att-d"><summary class="att-row" style="cursor:pointer;"><span>${esc(a.date)} ${esc(a.time)}</span><span>${a.pending?'<em style="color:#BA7517;">čaká na ručné hodnotenie</em>'+(a.err?` <span style="color:#A32D2D;font-size:11px;">(${esc(a.err)})</span>`:''):`${a.total} b. · známka <strong style="color:${GTC[a.grade]};">${a.grade}</strong>${a===best?' ★':''}${a.simFlag?' <span style="color:#BA7517;font-weight:500;" title="'+esc((a.sim||[]).map(x=>x.who.join(', ')+': '+(x.kinds.includes('img')?'obrázky '+x.img+'/'+x.of:'')+(x.kinds.length>1?', ':'')+(x.kinds.includes('text')?'komentár '+x.text+' %':'')).join(' | '))+'">🔁 podobné: '+esc((a.sim||[]).map(x=>x.who.join(', ')).join('; '))+'</span>':''}${a.review?' <span style="color:#A32D2D;font-weight:500;">🚩 na kontrolu'+(a.aiTotal?' (AI: '+a.aiTotal+' b.)':'')+'</span>':a.flags?' <span title="'+esc(a.flags.join(', '))+'">ℹ</span>':''}`}</span></summary>${attBody(a)}</details>`).join('');
     const bars=best?ex.criteria.map(cr=>{const sc=best.criteria&&best.criteria[cr.k]!==undefined?best.criteria[cr.k]:Math.round((best.total/100)*cr.m);const pct=Math.round((sc/cr.m)*100);const col=pct>=75?'#1D9E75':pct>=50?'#534AB7':pct>=35?'#BA7517':'#E24B4A';return`<div class="crit-row"><div class="cl">${esc(cr.n)}</div><div class="cb"><div class="cf" style="width:${pct}%;background:${col};"></div></div><div class="cn">${esc(sc)}/${cr.m}</div></div>`}).join(''):'';
     const lastA=rec.attempts[rec.attempts.length-1];
     const comm=(best&&best.comm)||(lastA&&lastA.comm)||'';
@@ -1410,9 +1479,9 @@ async function setActiveClass(){
 function exportCsv(){
   const d=T.data;
   const q=v=>`"${String(v??'').replace(/"/g,'""')}"`;
-  const lines=[['Žiak',...EX.map(e=>'Cv. '+e.id),'Hotovo','Priemer'].map(q).join(';')];
+  const lines=[['Žiak',...GEX().map(e=>'Cv. '+e.id),'Hotovo','Priemer'].map(q).join(';')];
   studentsOf(d.cls).forEach(s=>{
-    const gs=EX.map(ex=>{const c=cellFor(s.id,ex.id);return c.state==='ok'&&c.grade?c.grade:'';});
+    const gs=GEX().map(ex=>{const c=cellFor(s.id,ex.id);return c.state==='ok'&&c.grade?c.grade:'';});
     const nums=gs.filter(x=>x!=='');
     const avg=nums.length?(nums.reduce((a,b)=>a+b,0)/nums.length).toFixed(2).replace('.',','):'';
     lines.push([q(s.name),...gs,nums.length,avg].join(';'));
@@ -1441,7 +1510,7 @@ function renderOverview(){
   }
   const studs=studentsOf(T.data.cls);
   let total=0;
-  const per=EX.map(ex=>{
+  const per=GEX().map(ex=>{
     const cells=studs.map(s=>cellFor(s.id,ex.id)).filter(c=>c.state==='ok'&&c.grade);
     total+=cells.length;
     const withPct=cells.filter(c=>c.total!=null);
